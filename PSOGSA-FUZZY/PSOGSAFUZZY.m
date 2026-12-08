@@ -247,7 +247,7 @@ function [bestFit,bestInd,BestFitIter,BestIndIter,FAccessIter] = PSOGSAFUZZY(obj
     
     %w = divPercent;
     iwt = output(1);
-    c1=output(2);
+    C1=output(2);
     %end
     divIter(iter+1) = iwt;
     c1Iter(iter+1)=C1;
