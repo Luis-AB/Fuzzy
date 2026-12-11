@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+
+title: "A Stagnation- and Diversity-Driven Fuzzy Add-On for Particle Swarm Optimization Evaluated across PSO Variants"
+
+type: software
+
+authors:
+  - given-names: "Luis Ángel"
+    family-names: "Beltrán"
+
+  - given-names: "Daniel F."
+    family-names: "Zambrano-Gutiérrez"
+
+  - given-names: "José Carlos"
+    family-names: "Ortiz-Bayliss"
+
+  - given-names: "Juan Gabriel"
+    family-names: "Avina-Cervantes"
+
+  - given-names: "Diego"
+    family-names: "Oliva"
+
+  - given-names: "Marco Antonio"
+    family-names: "Pérez-Cisneros"
+
+version: "1.0.0"
+
+repository-code: "https://github.com/Luis-AB/Fuzzy"
+
+abstract: >
+  MATLAB implementation of a stagnation- and diversity-driven
+  Mamdani fuzzy controller for dynamic parameter adaptation
+  in particle swarm optimization variants, including BLPSO,
+  CLPSO, and PSOGSA.
+
+keywords:
+  - Particle Swarm Optimization
+  - Fuzzy Logic
+  - Parameter Adaptation
+  - Population Diversity
+  - Stagnation
+  - Metaheuristics
