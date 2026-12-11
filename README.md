@@ -1,5 +1,5 @@
 # Fuzzy
-Enhancing Particle Swarm Optimization via a Fuzzy Logic Add-On: A Comparative Study across PSO Variants
+A Stagnation- and Diversity-Driven Fuzzy Add-On for Particle Swarm Optimization Evaluated across PSO Variants
 
 ## Abstract
 
