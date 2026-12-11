@@ -1,10 +1,25 @@
 # Experimental Results
 
-This directory contains the experimental results associated with the paper:
+This directory provides access to the experimental results associated with the paper:
 
 **A Stagnation- and Diversity-Driven Fuzzy Add-On for Particle Swarm Optimization Evaluated across PSO Variants**
 
 The results are provided as MATLAB data files (`.mat`) to support the reproducibility and transparency of the experimental study.
+
+## Data Availability
+
+The experimental datasets are publicly available in Zenodo:
+
+[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097554.svg)](https://doi.org/10.5281/zenodo.25097554)
+
+Due to their size, the MATLAB data files are hosted in Zenodo rather than directly in this GitHub repository.
+
+| File | Description |
+| --- | --- |
+| `Datos30Dims.mat` | Experimental results for 30-dimensional problems. |
+| `Datos50Dims.mat` | Experimental results for 50-dimensional problems. |
+
+**Dataset:** https://doi.org/10.5281/zenodo.25097554
 
 ## Algorithms
 
@@ -40,7 +55,33 @@ The MATLAB files contain experimental results and, depending on the experiment, 
 
 ## Loading the Results
 
-The experimental results can be accessed directly in MATLAB using:
+Download the corresponding MATLAB data file from Zenodo and load it into the MATLAB workspace:
 
 ```matlab
-load('filename.mat');
+% Experimental results for 30 dimensions
+load('Datos30Dims.mat');
+
+% Experimental results for 50 dimensions
+load('Datos50Dims.mat');
+```
+
+## Associated Software
+
+The corresponding software release (v1.0.0) is permanently archived in Zenodo:
+
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097470.svg)](https://doi.org/10.5281/zenodo.25097470)
+
+- **Software version:** v1.0.0
+- **Software DOI:** https://doi.org/10.5281/zenodo.25097470
+- **GitHub repository:** https://github.com/Luis-AB/Fuzzy
+- **GitHub release:** https://github.com/Luis-AB/Fuzzy/releases/tag/v1.0.0
+
+## License
+
+The experimental dataset is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+
+## Citation
+
+If you use the software or experimental datasets in your research, please cite the corresponding Zenodo records.
+
+These resources are provided to facilitate independent verification, statistical analysis, and reproducibility of the experimental results reported in the manuscript.
